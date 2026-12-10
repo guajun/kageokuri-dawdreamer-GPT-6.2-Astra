@@ -1,0 +1,12 @@
+{
+  "frames": 10372320,
+  "channel_count": 2,
+  "rate_hz": 44100,
+  "sample_domain_snr_db": -2.921286441116541,
+  "waveform_correlation": -0.031184884831906016,
+  "rms_100ms_correlation": 0.9376004934029326,
+  "onset_strength_20ms_correlation": 0.7772634627093024,
+  "median_frame_chroma_cosine": 0.9286733269691467,
+  "mean_abs_mel_power_error_db": 4.734123229980469,
+  "peak": 1.0
+}
